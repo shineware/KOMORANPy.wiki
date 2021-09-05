@@ -1,1 +1,2 @@
-asdf
+- [KOMORANPy 사용 방법](https://github.com/shineware/KOMORANPy/wiki/PyKOMORAN-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+- [KOMORANPy 사용 방법2](https://github.com/shineware/KOMORANPy/wiki/PyKOMORAN-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
